@@ -1,0 +1,41 @@
+```html
+<!DOCTYPE html>
+<html ng-app="myapp">
+
+<head>
+    <meta charset="UTF-8">
+    <title>E-commerce SPA</title>
+
+    <!-- AngularJS -->
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular-route.min.js"></script>
+
+    <!-- App Scripts -->
+    <script src="app.js"></script>
+    <script src="product.js"></script>
+    <script src="cart.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>AngularJS E-commerce SPA</h2>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#!/home">Home</a> |
+        <a href="#!/products">Products</a> |
+        <a href="#!/cart">Cart</a>
+    </nav>
+
+    <hr>
+
+    <!-- View Rendering -->
+    <div ng-view></div>
+
+</body>
+
+</html>
+```

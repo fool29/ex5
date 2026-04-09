@@ -1,0 +1,18 @@
+<h3>Your Cart</h3>
+
+<div ng-if="items.length === 0">
+    <p>🛒 Cart is empty</p>
+</div>
+
+<div ng-repeat="item in items">
+    <p>{{item.name}} - ₹{{item.price}}</p>
+    <button ng-click="removeItem($index)">Remove</button>
+</div>
+
+<hr>
+
+<h4>Total: ₹{{getTotal()}}</h4>
+
+<button ng-click="clearAll()" ng-if="items.length > 0">
+    Clear Cart
+</button>
